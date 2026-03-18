@@ -1,0 +1,22 @@
+2026-03-11 20:09:52,178 [INFO] Starting Research-Grade Training Run: 20260311_200952
+2026-03-11 20:09:52,179 [INFO] Arguments: {"seed": 42, "epochs": 10, "lr": 0.001, "seq_len": 5, "lookahead": 75, "save_dir": "checkpoints", "data_dir": "sample-data/data"}
+2026-03-11 20:09:52,181 [INFO] Using device: cpu
+2026-03-11 20:09:52,183 [INFO] Initializing dataset extraction (Game 1 Holdout Training Strategy)
+2026-03-11 20:12:10,139 [INFO] Dataset finalized: 640 train, 160 val sequences.
+2026-03-11 20:12:35,272 [INFO] Epoch [1/10] -> Train MSE: 0.022917 | Val MSE: 0.006349
+2026-03-11 20:12:35,288 [INFO]   [Checkpoint] Best model updated (Val MSE: 0.006349)
+2026-03-11 20:13:07,200 [INFO] Epoch [2/10] -> Train MSE: 0.003412 | Val MSE: 0.002613
+2026-03-11 20:13:07,210 [INFO]   [Checkpoint] Best model updated (Val MSE: 0.002613)
+2026-03-11 20:13:46,848 [INFO] Epoch [3/10] -> Train MSE: 0.002615 | Val MSE: 0.004461
+2026-03-11 20:14:16,840 [INFO] Epoch [4/10] -> Train MSE: 0.002959 | Val MSE: 0.003476
+2026-03-11 20:14:41,604 [INFO] Epoch [5/10] -> Train MSE: 0.002780 | Val MSE: 0.002746
+2026-03-11 20:15:12,793 [INFO] Epoch [6/10] -> Train MSE: 0.002426 | Val MSE: 0.002276
+2026-03-11 20:15:12,804 [INFO]   [Checkpoint] Best model updated (Val MSE: 0.002276)
+2026-03-11 20:15:42,121 [INFO] Epoch [7/10] -> Train MSE: 0.002725 | Val MSE: 0.002132
+2026-03-11 20:15:42,139 [INFO]   [Checkpoint] Best model updated (Val MSE: 0.002132)
+2026-03-11 20:16:14,302 [INFO] Epoch [8/10] -> Train MSE: 0.002040 | Val MSE: 0.002159
+2026-03-11 20:16:49,129 [INFO] Epoch [9/10] -> Train MSE: 0.001899 | Val MSE: 0.002115
+2026-03-11 20:16:49,141 [INFO]   [Checkpoint] Best model updated (Val MSE: 0.002115)
+2026-03-11 20:17:21,313 [INFO] Epoch [10/10] -> Train MSE: 0.001923 | Val MSE: 0.002383
+2026-03-11 20:17:21,314 [INFO] Training session complete. Best Validation MSE: 0.002115
+2026-03-11 20:17:21,314 [INFO] Weights saved to: checkpoints/best_model.pth

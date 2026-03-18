@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "timestamp": "20260311_233530",
+        "num_seeds": 3,
+        "train_game": 1,
+        "val_game": 2
+    },
+    "aggregate_metrics": {
+        "SpatioTemporalGNN": {
+            "mean_mse": 0.000995695679328748,
+            "std_mse": 3.722505892087221e-05
+        },
+        "BaselineLSTM": {
+            "mean_mse": 0.001708763178278362,
+            "std_mse": 6.393978955307366e-06
+        },
+        "RandomForest": {
+            "mean_mse": 0.0017177076229674942,
+            "std_mse": 1.0136096834010917e-06
+        }
+    },
+    "statistical_tests": {
+        "paired_t_test_p_value": 0.0009458322148068873,
+        "bootstrap_95_ci_gnn_minus_lstm_mse": [
+            0.0006880658651730589,
+            0.0007541469207477867
+        ]
+    },
+    "ablations": {
+        "full_gnn_mse": 0.000990371973398552,
+        "ablation_no_velocity_mse": 0.000990371973398552,
+        "ablation_no_team_id_mse": 0.0011551382215343197
+    }
+}

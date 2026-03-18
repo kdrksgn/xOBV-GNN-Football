@@ -1,0 +1,29 @@
+{
+    "metadata": {
+        "timestamp": "20260311_200936",
+        "num_seeds": 5,
+        "train_game": 1,
+        "val_game": 2
+    },
+    "aggregate_metrics": {
+        "SpatioTemporalGNN": {
+            "mean_mse": 0.0008883656639484553,
+            "std_mse": 2.4220416754763266e-05
+        },
+        "BaselineLSTM": {
+            "mean_mse": 0.0019883689469787176,
+            "std_mse": 0.0006102937453805194
+        },
+        "RandomForest": {
+            "mean_mse": 0.0011005125214293425,
+            "std_mse": 2.523661756646172e-05
+        }
+    },
+    "statistical_tests": {
+        "paired_t_test_p_value": 0.024505711353692155,
+        "bootstrap_95_ci_gnn_minus_lstm_mse": [
+            0.0006019977408990948,
+            0.0016954680352215662
+        ]
+    }
+}

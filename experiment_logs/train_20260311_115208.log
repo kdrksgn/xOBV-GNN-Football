@@ -1,0 +1,1 @@
+--- Training Run 20260311_115208 ---\nArgs: {"seed": 42, "epochs": 5, "lr": 0.001, "seq_len": 5, "lookahead": 75, "save_dir": "checkpoints"}\n\nEpoch [1/5], Training MSE: 0.31162\nEpoch [2/5], Training MSE: 0.08940\nEpoch [3/5], Training MSE: 0.01193\nEpoch [4/5], Training MSE: 0.01283\nEpoch [5/5], Training MSE: 0.00646\n
